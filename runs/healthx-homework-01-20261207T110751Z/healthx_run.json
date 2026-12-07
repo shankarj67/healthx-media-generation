@@ -1,0 +1,142 @@
+{
+  "project": "HealthX",
+  "run_id": "20261207T110751Z",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "gpu": "L40S",
+  "seed": 7,
+  "generation_settings": {
+    "size": "512x512",
+    "num_inference_steps": 20,
+    "guidance_scale": 4.5,
+    "negative_prompt": ""
+  },
+  "campaign_guideline": "\nCreate a premium, trustworthy healthcare education campaign for HealthX,\na fictional hospital-owned nutrition and wellness brand.\n\nVisual identity:\n- Modern, clean, editorial healthcare photography.\n- Warm natural daylight and soft neutral backgrounds.\n- Palette: soft sage green, warm ivory, muted teal and subtle yellow accents.\n- Calm, optimistic, inclusive and evidence-oriented atmosphere.\n- Realistic people and natural expressions.\n- Professional art direction, uncluttered composition.\n- Leave clear negative space for text overlays.\n- Consistent lighting, color grading and visual treatment across the campaign.\n\nImportant:\n- Do not generate text, letters, numbers, logos, watermarks or labels.\n- Do not show medical procedures, diagnoses or treatment claims.\n- Avoid exaggerated before-and-after imagery.\n- Images are for general nutrition education, not personalised medical advice.\n",
+  "timestamps": {
+    "model_ready_at": "2026-12-07T11:09:43.308512+00:00",
+    "generation_started_at": "2026-12-07T11:10:33.282998+00:00",
+    "generation_finished_at": "2026-12-07T11:11:05.927780+00:00"
+  },
+  "timings_seconds": {
+    "model_readiness_wait": 0.84,
+    "batch_generation": 32.645,
+    "sum_of_request_latencies": 32.595,
+    "median_generation_per_image": 3.245
+  },
+  "region": null,
+  "platform": "Nebius Serverless AI Endpoint",
+  "preset": "Sana 1600M / L40S",
+  "billing": null,
+  "number_of_images": 10,
+  "assets": [
+    {
+      "id": "healthx_01",
+      "topic": "Vitamin D awareness",
+      "prompt": "\nCreate a premium, trustworthy healthcare education campaign for HealthX,\na fictional hospital-owned nutrition and wellness brand.\n\nVisual identity:\n- Modern, clean, editorial healthcare photography.\n- Warm natural daylight and soft neutral backgrounds.\n- Palette: soft sage green, warm ivory, muted teal and subtle yellow accents.\n- Calm, optimistic, inclusive and evidence-oriented atmosphere.\n- Realistic people and natural expressions.\n- Professional art direction, uncluttered composition.\n- Leave clear negative space for text overlays.\n- Consistent lighting, color grading and visual treatment across the campaign.\n\nImportant:\n- Do not generate text, letters, numbers, logos, watermarks or labels.\n- Do not show medical procedures, diagnoses or treatment claims.\n- Avoid exaggerated before-and-after imagery.\n- Images are for general nutrition education, not personalised medical advice.\n\n\nImage subject:\nA bright, peaceful morning scene with sunlight entering a modern home, a person enjoying the natural light near a window.",
+      "file": "/Users/SK/Desktop/media/production-ai-agents-for-media-generation/01-consistent-media-generation-on-serverless-gpus/code/runs/healthx-homework-01-20261207T110751Z/assets/healthx_01.png",
+      "seed": 7,
+      "generation_seconds": 3.285,
+      "file_size_bytes": 351890,
+      "sha256": "c0e3fcfc90dc95c32df27a6034a64c350063d5170f80070a5038b99c2f1f3367",
+      "status": "success"
+    },
+    {
+      "id": "healthx_02",
+      "topic": "Vitamin B12 awareness",
+      "prompt": "\nCreate a premium, trustworthy healthcare education campaign for HealthX,\na fictional hospital-owned nutrition and wellness brand.\n\nVisual identity:\n- Modern, clean, editorial healthcare photography.\n- Warm natural daylight and soft neutral backgrounds.\n- Palette: soft sage green, warm ivory, muted teal and subtle yellow accents.\n- Calm, optimistic, inclusive and evidence-oriented atmosphere.\n- Realistic people and natural expressions.\n- Professional art direction, uncluttered composition.\n- Leave clear negative space for text overlays.\n- Consistent lighting, color grading and visual treatment across the campaign.\n\nImportant:\n- Do not generate text, letters, numbers, logos, watermarks or labels.\n- Do not show medical procedures, diagnoses or treatment claims.\n- Avoid exaggerated before-and-after imagery.\n- Images are for general nutrition education, not personalised medical advice.\n\n\nImage subject:\nA thoughtful, healthy adult preparing a balanced vegetarian meal in a bright contemporary kitchen.",
+      "file": "/Users/SK/Desktop/media/production-ai-agents-for-media-generation/01-consistent-media-generation-on-serverless-gpus/code/runs/healthx-homework-01-20261207T110751Z/assets/healthx_02.png",
+      "seed": 7,
+      "generation_seconds": 3.167,
+      "file_size_bytes": 342567,
+      "sha256": "e31bb11094db9ffa7b7e8d0a10f33333c8bb91c8626f1f2abef00a3982ea451f",
+      "status": "success"
+    },
+    {
+      "id": "healthx_03",
+      "topic": "Vegetarian nutrition",
+      "prompt": "\nCreate a premium, trustworthy healthcare education campaign for HealthX,\na fictional hospital-owned nutrition and wellness brand.\n\nVisual identity:\n- Modern, clean, editorial healthcare photography.\n- Warm natural daylight and soft neutral backgrounds.\n- Palette: soft sage green, warm ivory, muted teal and subtle yellow accents.\n- Calm, optimistic, inclusive and evidence-oriented atmosphere.\n- Realistic people and natural expressions.\n- Professional art direction, uncluttered composition.\n- Leave clear negative space for text overlays.\n- Consistent lighting, color grading and visual treatment across the campaign.\n\nImportant:\n- Do not generate text, letters, numbers, logos, watermarks or labels.\n- Do not show medical procedures, diagnoses or treatment claims.\n- Avoid exaggerated before-and-after imagery.\n- Images are for general nutrition education, not personalised medical advice.\n\n\nImage subject:\nAn elegant overhead composition of a balanced vegetarian meal with lentils, leafy greens, dairy, vegetables and whole grains.",
+      "file": "/Users/SK/Desktop/media/production-ai-agents-for-media-generation/01-consistent-media-generation-on-serverless-gpus/code/runs/healthx-homework-01-20261207T110751Z/assets/healthx_03.png",
+      "seed": 7,
+      "generation_seconds": 3.889,
+      "file_size_bytes": 443667,
+      "sha256": "886e3308f27bd6226e57fb7acbf73c2c29c51a0cdbebbef1273685dd5c63f068",
+      "status": "success"
+    },
+    {
+      "id": "healthx_04",
+      "topic": "Sunlight and wellbeing",
+      "prompt": "\nCreate a premium, trustworthy healthcare education campaign for HealthX,\na fictional hospital-owned nutrition and wellness brand.\n\nVisual identity:\n- Modern, clean, editorial healthcare photography.\n- Warm natural daylight and soft neutral backgrounds.\n- Palette: soft sage green, warm ivory, muted teal and subtle yellow accents.\n- Calm, optimistic, inclusive and evidence-oriented atmosphere.\n- Realistic people and natural expressions.\n- Professional art direction, uncluttered composition.\n- Leave clear negative space for text overlays.\n- Consistent lighting, color grading and visual treatment across the campaign.\n\nImportant:\n- Do not generate text, letters, numbers, logos, watermarks or labels.\n- Do not show medical procedures, diagnoses or treatment claims.\n- Avoid exaggerated before-and-after imagery.\n- Images are for general nutrition education, not personalised medical advice.\n\n\nImage subject:\nAn adult taking a relaxed morning walk in a green park under gentle natural sunlight.",
+      "file": "/Users/SK/Desktop/media/production-ai-agents-for-media-generation/01-consistent-media-generation-on-serverless-gpus/code/runs/healthx-homework-01-20261207T110751Z/assets/healthx_04.png",
+      "seed": 7,
+      "generation_seconds": 3.259,
+      "file_size_bytes": 433592,
+      "sha256": "499a6d1d256e03f777c27b13c9918d103a08b558712ffddce77502bf93c03be5",
+      "status": "success"
+    },
+    {
+      "id": "healthx_05",
+      "topic": "Nutrition education",
+      "prompt": "\nCreate a premium, trustworthy healthcare education campaign for HealthX,\na fictional hospital-owned nutrition and wellness brand.\n\nVisual identity:\n- Modern, clean, editorial healthcare photography.\n- Warm natural daylight and soft neutral backgrounds.\n- Palette: soft sage green, warm ivory, muted teal and subtle yellow accents.\n- Calm, optimistic, inclusive and evidence-oriented atmosphere.\n- Realistic people and natural expressions.\n- Professional art direction, uncluttered composition.\n- Leave clear negative space for text overlays.\n- Consistent lighting, color grading and visual treatment across the campaign.\n\nImportant:\n- Do not generate text, letters, numbers, logos, watermarks or labels.\n- Do not show medical procedures, diagnoses or treatment claims.\n- Avoid exaggerated before-and-after imagery.\n- Images are for general nutrition education, not personalised medical advice.\n\n\nImage subject:\nA healthcare nutrition professional discussing a colourful balanced vegetarian meal with an adult in a bright consultation room.",
+      "file": "/Users/SK/Desktop/media/production-ai-agents-for-media-generation/01-consistent-media-generation-on-serverless-gpus/code/runs/healthx-homework-01-20261207T110751Z/assets/healthx_05.png",
+      "seed": 7,
+      "generation_seconds": 3.319,
+      "file_size_bytes": 374152,
+      "sha256": "8666e7fff1fba3a7842758f309934e836c5fe0c030a145726ab73223a9823431",
+      "status": "success"
+    },
+    {
+      "id": "healthx_06",
+      "topic": "Everyday food choices",
+      "prompt": "\nCreate a premium, trustworthy healthcare education campaign for HealthX,\na fictional hospital-owned nutrition and wellness brand.\n\nVisual identity:\n- Modern, clean, editorial healthcare photography.\n- Warm natural daylight and soft neutral backgrounds.\n- Palette: soft sage green, warm ivory, muted teal and subtle yellow accents.\n- Calm, optimistic, inclusive and evidence-oriented atmosphere.\n- Realistic people and natural expressions.\n- Professional art direction, uncluttered composition.\n- Leave clear negative space for text overlays.\n- Consistent lighting, color grading and visual treatment across the campaign.\n\nImportant:\n- Do not generate text, letters, numbers, logos, watermarks or labels.\n- Do not show medical procedures, diagnoses or treatment claims.\n- Avoid exaggerated before-and-after imagery.\n- Images are for general nutrition education, not personalised medical advice.\n\n\nImage subject:\nA carefully arranged selection of milk, curd, paneer, beans, leafy greens and fresh vegetables on a clean kitchen counter.",
+      "file": "/Users/SK/Desktop/media/production-ai-agents-for-media-generation/01-consistent-media-generation-on-serverless-gpus/code/runs/healthx-homework-01-20261207T110751Z/assets/healthx_06.png",
+      "seed": 7,
+      "generation_seconds": 3.039,
+      "file_size_bytes": 354391,
+      "sha256": "c06c4971f71984c2f077335e31bf263eb7b7a1f80d101862df8ea6cb898e660c",
+      "status": "success"
+    },
+    {
+      "id": "healthx_07",
+      "topic": "Healthy lifestyle",
+      "prompt": "\nCreate a premium, trustworthy healthcare education campaign for HealthX,\na fictional hospital-owned nutrition and wellness brand.\n\nVisual identity:\n- Modern, clean, editorial healthcare photography.\n- Warm natural daylight and soft neutral backgrounds.\n- Palette: soft sage green, warm ivory, muted teal and subtle yellow accents.\n- Calm, optimistic, inclusive and evidence-oriented atmosphere.\n- Realistic people and natural expressions.\n- Professional art direction, uncluttered composition.\n- Leave clear negative space for text overlays.\n- Consistent lighting, color grading and visual treatment across the campaign.\n\nImportant:\n- Do not generate text, letters, numbers, logos, watermarks or labels.\n- Do not show medical procedures, diagnoses or treatment claims.\n- Avoid exaggerated before-and-after imagery.\n- Images are for general nutrition education, not personalised medical advice.\n\n\nImage subject:\nA diverse group of adults enjoying a relaxed outdoor walk together in a green urban park.",
+      "file": "/Users/SK/Desktop/media/production-ai-agents-for-media-generation/01-consistent-media-generation-on-serverless-gpus/code/runs/healthx-homework-01-20261207T110751Z/assets/healthx_07.png",
+      "seed": 7,
+      "generation_seconds": 3.064,
+      "file_size_bytes": 496020,
+      "sha256": "a393e18d497186a7f3869f6dfb6248c4a789d69129d49814a0ab65d6b4026881",
+      "status": "success"
+    },
+    {
+      "id": "healthx_08",
+      "topic": "Understanding nutrients",
+      "prompt": "\nCreate a premium, trustworthy healthcare education campaign for HealthX,\na fictional hospital-owned nutrition and wellness brand.\n\nVisual identity:\n- Modern, clean, editorial healthcare photography.\n- Warm natural daylight and soft neutral backgrounds.\n- Palette: soft sage green, warm ivory, muted teal and subtle yellow accents.\n- Calm, optimistic, inclusive and evidence-oriented atmosphere.\n- Realistic people and natural expressions.\n- Professional art direction, uncluttered composition.\n- Leave clear negative space for text overlays.\n- Consistent lighting, color grading and visual treatment across the campaign.\n\nImportant:\n- Do not generate text, letters, numbers, logos, watermarks or labels.\n- Do not show medical procedures, diagnoses or treatment claims.\n- Avoid exaggerated before-and-after imagery.\n- Images are for general nutrition education, not personalised medical advice.\n\n\nImage subject:\nA clean editorial still life of nutritious vegetarian ingredients arranged by colour, with a subtle scientific educational atmosphere.",
+      "file": "/Users/SK/Desktop/media/production-ai-agents-for-media-generation/01-consistent-media-generation-on-serverless-gpus/code/runs/healthx-homework-01-20261207T110751Z/assets/healthx_08.png",
+      "seed": 7,
+      "generation_seconds": 3.231,
+      "file_size_bytes": 367783,
+      "sha256": "41d5c025dd604531bb7a217c237f2efe8f548ddaa40f1dc73de6d5b3d7d1b58d",
+      "status": "success"
+    },
+    {
+      "id": "healthx_09",
+      "topic": "Family nutrition",
+      "prompt": "\nCreate a premium, trustworthy healthcare education campaign for HealthX,\na fictional hospital-owned nutrition and wellness brand.\n\nVisual identity:\n- Modern, clean, editorial healthcare photography.\n- Warm natural daylight and soft neutral backgrounds.\n- Palette: soft sage green, warm ivory, muted teal and subtle yellow accents.\n- Calm, optimistic, inclusive and evidence-oriented atmosphere.\n- Realistic people and natural expressions.\n- Professional art direction, uncluttered composition.\n- Leave clear negative space for text overlays.\n- Consistent lighting, color grading and visual treatment across the campaign.\n\nImportant:\n- Do not generate text, letters, numbers, logos, watermarks or labels.\n- Do not show medical procedures, diagnoses or treatment claims.\n- Avoid exaggerated before-and-after imagery.\n- Images are for general nutrition education, not personalised medical advice.\n\n\nImage subject:\nA family preparing a wholesome vegetarian meal together in a bright, modern home kitchen.",
+      "file": "/Users/SK/Desktop/media/production-ai-agents-for-media-generation/01-consistent-media-generation-on-serverless-gpus/code/runs/healthx-homework-01-20261207T110751Z/assets/healthx_09.png",
+      "seed": 7,
+      "generation_seconds": 3.333,
+      "file_size_bytes": 372432,
+      "sha256": "55725f14e8da14c43ebc0c7260f0198927182c16573941aa3f3ec48cb7fd9f56",
+      "status": "success"
+    },
+    {
+      "id": "healthx_10",
+      "topic": "Preventive health awareness",
+      "prompt": "\nCreate a premium, trustworthy healthcare education campaign for HealthX,\na fictional hospital-owned nutrition and wellness brand.\n\nVisual identity:\n- Modern, clean, editorial healthcare photography.\n- Warm natural daylight and soft neutral backgrounds.\n- Palette: soft sage green, warm ivory, muted teal and subtle yellow accents.\n- Calm, optimistic, inclusive and evidence-oriented atmosphere.\n- Realistic people and natural expressions.\n- Professional art direction, uncluttered composition.\n- Leave clear negative space for text overlays.\n- Consistent lighting, color grading and visual treatment across the campaign.\n\nImportant:\n- Do not generate text, letters, numbers, logos, watermarks or labels.\n- Do not show medical procedures, diagnoses or treatment claims.\n- Avoid exaggerated before-and-after imagery.\n- Images are for general nutrition education, not personalised medical advice.\n\n\nImage subject:\nA friendly healthcare professional having a calm, reassuring conversation with an adult in a modern hospital wellness centre.",
+      "file": "/Users/SK/Desktop/media/production-ai-agents-for-media-generation/01-consistent-media-generation-on-serverless-gpus/code/runs/healthx-homework-01-20261207T110751Z/assets/healthx_10.png",
+      "seed": 7,
+      "generation_seconds": 3.009,
+      "file_size_bytes": 352195,
+      "sha256": "1348c945beb331c2cc923ff5529f0461fe2ef31a5607e5ab8e1cab5c2efea54c",
+      "status": "success"
+    }
+  ]
+}

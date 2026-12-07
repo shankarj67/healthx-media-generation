@@ -1,0 +1,38 @@
+cat > .gitignore <<'EOF'
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*token*
+*secret*
+credentials.json
+service-account*.json
+
+# Model weights and caches
+.cache/
+huggingface/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+
+# Logs and OS files
+*.log
+.DS_Store
+
+# Editor
+.vscode/
+EOF

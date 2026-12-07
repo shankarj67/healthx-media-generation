@@ -1,0 +1,29 @@
+{
+  "n": 10,
+  "gpu": "L40S",
+  "runtime_s": 32.645,
+  "started_at": "2026-12-07T11:10:33.282998+00:00",
+  "region": null,
+  "platform": "Nebius Serverless AI Endpoint",
+  "preset": "Sana 1600M / L40S",
+  "billing": null,
+  "steps": {
+    "image": {
+      "load_s": 0.84,
+      "latency_s": {
+        "healthx_01": 3.285,
+        "healthx_02": 3.167,
+        "healthx_03": 3.889,
+        "healthx_04": 3.259,
+        "healthx_05": 3.319,
+        "healthx_06": 3.039,
+        "healthx_07": 3.064,
+        "healthx_08": 3.231,
+        "healthx_09": 3.333,
+        "healthx_10": 3.009
+      },
+      "median_s": 3.245,
+      "total_s": 32.595
+    }
+  }
+}
