@@ -13,6 +13,8 @@ env/
 .ipynb_checkpoints/
 
 # Secrets and credentials
+.env.*
+.env.example
 .env
 .env.*
 !.env.example
